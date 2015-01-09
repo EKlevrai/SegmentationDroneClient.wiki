@@ -1,0 +1,1 @@
+Creer un callback en lien avec la socket
